@@ -2,7 +2,7 @@
 
 This can be done by either adding  the dll or installing the nuget package
 ```nuget
-Install-Package
+PM> Install-Package NetflixShakti.net
 ```
 ## 2. Get user credentials
 Because the Shakti api is user specific you need to implement an authentication method.
