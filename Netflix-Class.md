@@ -10,8 +10,7 @@
 ## Methods
 | Method Name                         | Return Type             | Description                                                                         |
 |-------------------------------------|:-----------------------:|-------------------------------------------------------------------------------------|
-| Netflix.**GetViewHistory()**        | Task<List<ViewHistory>> | Get the whole viewing history of the currently active profile.                      |
-| Netflix.**GetViewHistoryFromPages()** | Task<ViewHistory>       | Converts the ViewHistory pages list to a single object.                             |
+| Netflix.**GetViewHistory()**        | Task<ViewHistory> | Get the whole viewing history of the currently active profile.                      |
 | Netflix.**GetTotalWatchTime()**     | TimeSpan                | Get a timespan of how long the currently active profile has watched.                |
 | Netflix.**LoadNetflixProfiles()**   | Task                    | (Re)loads the netflix profiles associated with the current account.                 |
 | Netflix.**SwitchProfile(Profile)**  | Task                    | Switches the active profile.                                                        |
