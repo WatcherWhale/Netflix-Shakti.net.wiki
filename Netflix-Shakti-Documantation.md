@@ -1,4 +1,4 @@
-## PathEvaluator
+# PathEvaluator
 ```json
 {
   "paths":[
@@ -9,3 +9,15 @@
   ]
 }
 ```
+## Types
+| Type    | Description |
+|---------|-------------|
+| Videos  |             |
+| Genres  |             |
+| Person  |             |
+| Seasons |             |
+| Lolomos |             |
+| Search  |             |
+
+
+
