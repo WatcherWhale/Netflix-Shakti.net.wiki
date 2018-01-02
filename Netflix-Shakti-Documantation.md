@@ -2,10 +2,10 @@
 ```json
 {
   "paths":[
-    Type,
-    Id,
-    Attribute(s),
-    Quantity
+    "Type",
+    "Id",
+    "Attribute(s)",
+    "Quantity"
   ]
 }
 ```
